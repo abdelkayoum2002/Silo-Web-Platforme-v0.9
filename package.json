@@ -1,0 +1,46 @@
+{
+  "name": "silo-web-platforme-0.9",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node main.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "aedes": "^0.51.3",
+    "bcryptjs": "^3.0.2",
+    "better-sqlite3": "^12.4.1",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^17.2.3",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "fs": "^0.0.1-security",
+    "http": "^0.0.1-security",
+    "jsonwebtoken": "^9.0.2",
+    "module-alias": "^2.2.3",
+    "path": "^0.12.7",
+    "socket.io": "^4.8.1",
+    "ua-parser-js": "^2.0.5",
+    "ws": "^8.18.3"
+  },
+  "_moduleAliases": {
+    "@root": ".",
+    "@src": "./src",
+    "@views": "./views",
+    "@routes": "./src/routes",
+    "@routes_express": "./src/routes/express",
+    "@routes_socket": "./src/routes/socket",
+    "@init": "./src/init",
+    "@middlewares": "./src/middlewares",
+    "@middlewares_express": "./src/middlewares/express",
+    "@middlewares_socket": "./src/middlewares/socket",
+    "@database": "./src",
+    "@helper": "./src/helper",
+    "@security": "./src/security"
+  }
+}
